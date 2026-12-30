@@ -1,2 +1,35 @@
-# Barber-Management-System
-Barber Management System is a web-based application developed to manage barber shop operations digitally. It includes customer management, barber management, service management, appointment booking, scheduling, and status tracking. Developed using HTML, CSS, JavaScript, PHP, and MySQL as a college academic project.
+Barber Management System
+Project Description
+Barber Management System is a web-based application developed to manage barber shop operations digitally.
+Features
+
+Customer Management
+Barber Management
+Service Management
+Appointment Booking
+Appointment Scheduling
+Appointment Status Tracking
+
+Technologies Used
+
+HTML
+CSS
+JavaScript
+PHP
+MySQL
+XAMPP
+
+Project Details
+
+Project: College Academic Project
+Course: T.Y.B.B.A. (Computer Application)
+Semester: V
+Academic Year: 2026–2027
+
+Developed By
+
+Prajwal Deshmukh
+
+
+University
+Savitribai Phule Pune University
